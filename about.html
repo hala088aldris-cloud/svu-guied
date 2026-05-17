@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Events Guide</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <link rel="icon" type="image/svg+xml" href="./assets/images/logo.svg" />
+  </head>
+  <body>
+    <!-- ===== Navigation Bar ===== -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="./index.html">
+          <img
+            src="./assets/images/logo.svg"
+            alt="Events Guide"
+            class="brand-icon"
+          />
+          Events Guide
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-1">
+            <li class="nav-item">
+              <a class="nav-link" href="./index.html"
+                ><i class="fas fa-home me-1"></i> Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./events.html"
+                ><i class="fas fa-calendar-alt me-1"></i> Events</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="./about.html"
+                ><i class="fas fa-info-circle me-1"></i> About</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html"
+                ><i class="fas fa-envelope me-1"></i> Contact</a
+              >
+            </li>
+          </ul>
+          <div class="d-flex align-items-center gap-2">
+            <button
+              id="darkModeBtn"
+              class="theme-toggle"
+              onclick="toggleDarkMode()"
+              title="Dark Mode"
+              aria-label="Toggle dark mode"
+            >
+              <div class="toggle-track">
+                <div class="toggle-bg toggle-bg-day"></div>
+                <div class="toggle-bg toggle-bg-night"></div>
+                <div class="toggle-clouds">
+                  <i class="fas fa-cloud"></i>
+                  <i class="fas fa-cloud"></i>
+                </div>
+                <div class="toggle-stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+              </div>
+              <div class="toggle-thumb">
+                <i class="fas fa-sun icon-sun"></i>
+                <i class="fas fa-moon icon-moon"></i>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header" style="padding: 50px 0">
+      <div class="container text-center">
+        <span class="badge bg-warning text-dark px-3 py-2 mb-3" style="font-size: 0.8rem; letter-spacing: 1px;">ABOUT US</span>
+        <h2 class="fw-bold mb-2" style="font-size: 2.4rem;">
+          We're on a Mission to <span style="color: var(--accent);">Connect People</span> Through Events
+        </h2>
+        <p class="opacity-75 fs-5" style="max-width: 600px; margin: 0 auto;">
+          Every great experience starts with discovery. We make it happen.
+        </p>
+      </div>
+    </div>
+
+    <!-- Our Story -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <div class="section-title text-start animate-in-left" style="margin-bottom: 20px;">
+              <h2>Our Story</h2>
+            </div>
+            <p class="lh-lg fs-5 fw-semibold" style="color: var(--text-heading);">
+              Events Guide was born from a simple belief: <span style="color: var(--secondary);">everyone deserves access to culture, sports, music, and entertainment.</span>
+            </p>
+            <p class="lh-lg" style="color: var(--text-muted); font-size: 1.02rem;">
+              We noticed that finding local events in Syria was fragmented and frustrating — event posters on walls, scattered social media posts, word of mouth. People were missing out on incredible experiences simply because they didn't know they existed. So we built a single, comprehensive platform that brings every event together in one place.
+            </p>
+            <p class="lh-lg" style="color: var(--text-muted); font-size: 1.02rem;">
+              Today, Events Guide serves as the go-to destination for anyone looking to discover what's happening around them — from art exhibitions and music concerts to sports tournaments and family festivals. We're not just listing events; we're building a community around shared experiences.
+            </p>
+            <div class="d-flex gap-3 flex-wrap mt-4">
+              <div class="d-flex align-items-center gap-2 px-4 py-2 rounded-pill animate-in stagger-1" style="background: linear-gradient(135deg, rgba(6,182,212,0.1), rgba(6,182,212,0.05)); border: 1px solid rgba(6,182,212,0.2);">
+                <i class="fas fa-check-circle" style="color: var(--secondary);"></i>
+                <span class="fw-bold" style="color: var(--text-main);">100% Free</span>
+              </div>
+              <div class="d-flex align-items-center gap-2 px-4 py-2 rounded-pill animate-in stagger-2" style="background: linear-gradient(135deg, rgba(5,150,105,0.1), rgba(5,150,105,0.05)); border: 1px solid rgba(5,150,105,0.2);">
+                <i class="fas fa-sync-alt" style="color: #059669;"></i>
+                <span class="fw-bold" style="color: var(--text-main);">Always Updated</span>
+              </div>
+              <div class="d-flex align-items-center gap-2 px-4 py-2 rounded-pill animate-in stagger-3" style="background: linear-gradient(135deg, rgba(245,158,11,0.1), rgba(245,158,11,0.05)); border: 1px solid rgba(245,158,11,0.2);">
+                <i class="fas fa-mouse-pointer" style="color: var(--accent);"></i>
+                <span class="fw-bold" style="color: var(--text-main);">Simple to Use</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 text-center">
+            <div class="animate-in-right" style="background: linear-gradient(135deg, var(--primary), #1a2d52); border-radius: 24px; padding: 48px 36px; color: #fff; position: relative; overflow: hidden;">
+              <div style="position: absolute; inset: 0; background: radial-gradient(ellipse at 30% 30%, rgba(6,182,212,0.1) 0%, transparent 60%), radial-gradient(ellipse at 70% 70%, rgba(245,158,11,0.08) 0%, transparent 50%); pointer-events: none;"></div>
+              <i class="fas fa-quote-left" style="font-size: 2rem; color: var(--accent); opacity: 0.5; display: block; margin-bottom: 12px;"></i>
+              <p class="lh-lg fs-5 fst-italic" style="position: relative;">
+                "We believe that access to culture and entertainment is not a luxury — it's a right. Our mission is to make every event in Syria discoverable, accessible, and enjoyable for everyone."
+              </p>
+              <div style="width: 40px; height: 3px; background: var(--accent); margin: 16px auto; border-radius: 4px;"></div>
+              <p class="fw-bold mb-0" style="position: relative;">— Events Guide Team</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- By the Numbers -->
+    <section class="py-5" style="background: var(--bg-body);">
+      <div class="container">
+        <div class="section-title animate-in">
+          <h2>Events Guide by the Numbers</h2>
+          <p>Our growing impact across Syria</p>
+        </div>
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-3 col-6">
+            <div class="text-center p-4 animate-in stagger-1">
+              <div style="font-size: 2.8rem; font-weight: 800; color: var(--secondary); line-height: 1;">14+</div>
+              <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 6px; font-weight: 600;">Events Listed</div>
+            </div>
+          </div>
+          <div class="col-md-3 col-6">
+            <div class="text-center p-4 animate-in stagger-2">
+              <div style="font-size: 2.8rem; font-weight: 800; color: var(--accent); line-height: 1;">4</div>
+              <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 6px; font-weight: 600;">Event Categories</div>
+            </div>
+          </div>
+          <div class="col-md-3 col-6">
+            <div class="text-center p-4 animate-in stagger-3">
+              <div style="font-size: 2.8rem; font-weight: 800; color: #059669; line-height: 1;">10+</div>
+              <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 6px; font-weight: 600;">Cities Covered</div>
+            </div>
+          </div>
+          <div class="col-md-3 col-6">
+            <div class="text-center p-4 animate-in stagger-4">
+              <div style="font-size: 2.8rem; font-weight: 800; color: #7c3aed; line-height: 1;">100%</div>
+              <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 6px; font-weight: 600;">Free Access</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What We Stand For -->
+    <section class="py-5">
+      <div class="container">
+        <div class="section-title animate-in">
+          <h2>What We Stand For</h2>
+          <p>Three core principles guide everything we do</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="about-feature-card animate-in stagger-1">
+              <div class="feat-icon" style="background: linear-gradient(135deg, var(--primary-light), var(--secondary));">
+                <i class="fas fa-compass"></i>
+              </div>
+              <h5 class="fw-bold mb-2">Discover Without Limits</h5>
+              <p>
+                We believe everyone should be able to find events that match their interests. Our smart search and filters put the power of discovery in your hands — quickly, intuitively, and beautifully.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="about-feature-card animate-in stagger-2">
+              <div class="feat-icon" style="background: linear-gradient(135deg, #059669, #10b981);">
+                <i class="fas fa-shield-alt"></i>
+              </div>
+              <h5 class="fw-bold mb-2">Trust Through Transparency</h5>
+              <p>
+                Every event on our platform is verified for accuracy. We provide complete, up-to-date information so you can plan your experiences with confidence — no surprises, no outdated listings.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="about-feature-card animate-in stagger-3">
+              <div class="feat-icon" style="background: linear-gradient(135deg, #d97706, var(--accent));">
+                <i class="fas fa-handshake"></i>
+              </div>
+              <h5 class="fw-bold mb-2">Community First</h5>
+              <p>
+                Events bring people together. We're building more than a directory — we're fostering a community where organizers, attendees, and culture lovers connect, collaborate, and grow together.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="py-5" style="background: var(--bg-body);">
+      <div class="container">
+        <div class="section-title animate-in">
+          <h2>How It Works</h2>
+          <p>Finding your next experience takes just three steps</p>
+        </div>
+        <div class="row g-4 justify-content-center">
+          <div class="col-lg-4 col-md-6">
+            <div class="text-center p-4 animate-in stagger-1">
+              <div style="width: 64px; height: 64px; border-radius: 50%; background: linear-gradient(135deg, var(--secondary), #0891b2); display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; color: #fff; font-size: 1.5rem; font-weight: 800;">1</div>
+              <h5 class="fw-bold mb-2" style="color: var(--text-heading);">Browse Events</h5>
+              <p style="color: var(--text-muted); font-size: 0.92rem; line-height: 1.7;">
+                Explore our curated collection of cultural, sports, music, and family events. Use search and filters to find exactly what you're looking for.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="text-center p-4 animate-in stagger-2">
+              <div style="width: 64px; height: 64px; border-radius: 50%; background: linear-gradient(135deg, var(--accent), #d97706); display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; color: #fff; font-size: 1.5rem; font-weight: 800;">2</div>
+              <h5 class="fw-bold mb-2" style="color: var(--text-heading);">Explore Details</h5>
+              <p style="color: var(--text-muted); font-size: 0.92rem; line-height: 1.7;">
+                Get all the information you need — date, location, description, and more. Add events to your Google Calendar or share them with friends.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="text-center p-4 animate-in stagger-3">
+              <div style="width: 64px; height: 64px; border-radius: 50%; background: linear-gradient(135deg, #7c3aed, #6d28d9); display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; color: #fff; font-size: 1.5rem; font-weight: 800;">3</div>
+              <h5 class="fw-bold mb-2" style="color: var(--text-heading);">Attend & Enjoy</h5>
+              <p style="color: var(--text-muted); font-size: 0.92rem; line-height: 1.7;">
+                Book your spot, mark your calendar, and show up. Every experience starts with a single click — and we make that click effortless.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What Sets Us Apart -->
+    <section class="py-5">
+      <div class="container">
+        <div class="section-title animate-in">
+          <h2>What Sets Us Apart</h2>
+          <p>Why Events Guide is the most trusted platform in Syria</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="policy-card text-center p-4 animate-in stagger-1">
+              <div style="font-size: 2rem; color: var(--secondary); margin-bottom: 12px;"><i class="fas fa-database"></i></div>
+              <h6 class="fw-bold mb-2" style="color: var(--text-heading);">Centralized Hub</h6>
+              <p style="color: var(--text-muted); font-size: 0.88rem; margin: 0;">All events in one place — no more hopping between social media pages and posters.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="policy-card text-center p-4 animate-in stagger-2">
+              <div style="font-size: 2rem; color: #059669; margin-bottom: 12px;"><i class="fas fa-check-double"></i></div>
+              <h6 class="fw-bold mb-2" style="color: var(--text-heading);">Verified Listings</h6>
+              <p style="color: var(--text-muted); font-size: 0.88rem; margin: 0;">Every event is reviewed for accuracy so you never show up to a cancelled or outdated listing.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="policy-card text-center p-4 animate-in stagger-3">
+              <div style="font-size: 2rem; color: var(--accent); margin-bottom: 12px;"><i class="fas fa-mobile-alt"></i></div>
+              <h6 class="fw-bold mb-2" style="color: var(--text-heading);">Mobile-Friendly</h6>
+              <p style="color: var(--text-muted); font-size: 0.88rem; margin: 0;">Designed for every device — find events on the go, from your phone, tablet, or desktop.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="policy-card text-center p-4 animate-in stagger-4">
+              <div style="font-size: 2rem; color: #7c3aed; margin-bottom: 12px;"><i class="fas fa-heart"></i></div>
+              <h6 class="fw-bold mb-2" style="color: var(--text-heading);">Built for Syria</h6>
+              <p style="color: var(--text-muted); font-size: 0.88rem; margin: 0;">Locally focused, culturally aware — designed specifically for the Syrian community.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Team -->
+    <section class="py-5" style="background: var(--bg-body);">
+      <div class="container">
+        <div class="section-title animate-in">
+          <h2>Meet the Creator</h2>
+          <p>Built with passion, powered by purpose</p>
+        </div>
+        <div class="row g-4 justify-content-center">
+          <div class="col-lg-4 col-md-6">
+            <div class="team-card">
+              <div class="avatar" style="background: linear-gradient(135deg, #7c3aed, #a78bfa);">
+                <i class="fas fa-user"></i>
+              </div>
+              <h5>Hala Aldris</h5>
+              <p class="text-muted small">Hala_272666</p>
+              <span class="badge mt-1" style="background: linear-gradient(135deg, #7c3aed, #6d28d9); color: #fff;">Full Stack Developer</span>
+              <p class="text-muted small mt-3 mb-0" style="line-height: 1.6; max-width: 280px; margin: 0 auto;">
+                Computer Science student at Syrian Virtual University, passionate about building technology that connects communities.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Event Submission Policies -->
+    <section class="py-5">
+      <div class="container">
+        <div class="section-title animate-in">
+          <h2>Event Submission Policies</h2>
+          <p>Guidelines to ensure quality and reliability across our platform</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="policy-card">
+              <h5 class="fw-bold mb-3" style="color: #059669;">
+                <i class="fas fa-check-circle me-2"></i>Acceptance Criteria
+              </h5>
+              <ul class="lh-lg" style="color: var(--text-muted);">
+                <li class="mb-2">Events must be suitable for all ages or clearly categorized</li>
+                <li class="mb-2">Complete information must be provided: date, location, and category</li>
+                <li class="mb-2">Attached images must be clear and high quality</li>
+                <li class="mb-2">Commercial events are acceptable if their nature is clear</li>
+                <li>Management reserves the right to reject any event that doesn't comply with site policy</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="policy-card">
+              <h5 class="fw-bold mb-3" style="color: #dc2626;">
+                <i class="fas fa-times-circle me-2"></i>Unacceptable Content
+              </h5>
+              <ul class="lh-lg" style="color: var(--text-muted);">
+                <li class="mb-2">Content that incites hatred or discrimination</li>
+                <li class="mb-2">Fake or unreliable events</li>
+                <li class="mb-2">Content that violates local laws</li>
+                <li class="mb-2">Images that violate intellectual property rights</li>
+                <li>Misleading or false information</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-4">
+          <a href="./contact.html" class="btn btn-lg px-5 fw-bold" style="background: linear-gradient(135deg, var(--primary-light), var(--secondary)); border: none; border-radius: var(--radius-full); color: #fff; padding: 14px 40px; transition: var(--transition);">
+            <i class="fas fa-paper-plane me-2"></i>Submit Your Event
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="footer-brand">
+              <img src="./assets/images/logo.svg" alt="Events Guide" />
+              Events Guide
+            </div>
+            <p class="footer-desc">
+              Your comprehensive platform for discovering cultural, sports,
+              music, and family events in Syria. Find your next experience.
+            </p>
+          </div>
+          <div class="col-lg-2 col-md-6 col-6">
+            <h5>Quick Links</h5>
+            <ul class="footer-links">
+              <li><a href="./index.html">Home</a></li>
+              <li><a href="./events.html">Events</a></li>
+              <li><a href="./about.html">About Us</a></li>
+              <li><a href="./contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6 col-6">
+            <h5>Contact</h5>
+            <div class="footer-contact-item">
+              <i class="fas fa-envelope"></i>
+              <span>info@events-guide.com</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fas fa-phone"></i>
+              <span>+963 11 234 5678</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Damascus, Syria</span>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h5>Follow Us</h5>
+            <div class="footer-social">
+              <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+              <a href="#" title="Telegram"><i class="fab fa-telegram"></i></a>
+            </div>
+          </div>
+        </div>
+        <hr />
+        <div class="footer-bottom">
+          &copy; <span id="footerYear"></span> Events Guide &mdash; BWP401
+          &mdash; Syrian Virtual University
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll Up / Down Button -->
+    <button id="scrollBtn" onclick="scrollBtnClick()" title="Scroll to Bottom">
+      <i class="fas fa-chevron-down"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>

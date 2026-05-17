@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1,
+    "title": "Summer Music Festival",
+    "description": "The annual Summer Music Festival represents a cornerstone of the region's cultural calendar, bringing together an internationally acclaimed ensemble of musicians and performers for an immersive auditory experience. Scheduled to take place at the National Theater in Damascus, this event features a meticulously curated programme spanning multiple genres, including contemporary fusion, traditional Arabic melodies, and orchestral arrangements. Attendees can expect state-of-the-art acoustics, ambient lighting installations, and a vibrant outdoor atmosphere designed to foster community engagement. The festival also includes auxiliary workshops on musical improvisation and instrument craftsmanship, making it an educational as well as an entertainment-oriented occasion. This year's edition promises expanded seating capacity, enhanced concessions, and a dedicated cultural village featuring local artisans and culinary vendors.",
+    "category": "music",
+    "location": "National Theater - Damascus",
+    "event_date": "2026-07-15",
+    "image": "https://picsum.photos/800/450?random=1"
+  },
+  {
+    "id": 2,
+    "title": "University Football Championship",
+    "description": "The University Football Championship is an annually convened intercollegiate sporting event that draws participation from academic institutions across the Syrian governorates. Organised under the auspices of the University Sports Federation, the tournament adheres to international football regulations and features a knockout-stage format culminating in a final match held at the University Stadium in Damascus. Participating teams undergo rigorous preliminary rounds, with qualified squads advancing to compete for the championship trophy, individual medals, and merit-based athletic scholarships. The event promotes physical fitness, teamwork, and institutional pride while serving as a scouting platform for emerging athletic talent. In addition to the matches, the programme includes coaching clinics, sports medicine lectures, and networking sessions for student-athletes and academic representatives.",
+    "category": "sports",
+    "location": "University Stadium - Damascus",
+    "event_date": "2026-06-20",
+    "image": "https://picsum.photos/800/450?random=2"
+  },
+  {
+    "id": 3,
+    "title": "Visual Arts Exhibition",
+    "description": "The Visual Arts Exhibition is a juried showcase of contemporary and classical artworks presented at the National Museum's Exhibition Hall in Damascus. Featuring over one hundred works spanning oil painting, sculpture, mixed-media installation, digital art, and textile design, the exhibition provides a critical platform for emerging and established artists to engage with diverse audiences. The curatorial framework emphasises thematic coherence around identity, heritage, and socio-political discourse within the Arab world. Each submission undergoes a blind review process conducted by an academic panel comprising art historians and practising artists. Parallel to the exhibition, a series of lectures and panel discussions address topics such as preservation techniques, the economics of art, and the role of visual culture in national identity formation.",
+    "category": "culture",
+    "location": "Exhibition Hall - National Museum",
+    "event_date": "2026-05-10",
+    "image": "https://picsum.photos/800/450?random=3"
+  },
+  {
+    "id": 4,
+    "title": "Family Day in the Park",
+    "description": "Family Day in the Park is a community-oriented recreational event designed to promote intergenerational bonding and active lifestyle practices among residents of Damascus and its surrounding municipalities. Held at Tishreen Park, the event encompasses a diverse array of activities organised into thematic zones, including a children's entertainment sector with inflatable structures and face-painting stations, a sports zone featuring supervised athletic games, and a cultural pavilion hosting storytelling sessions and theatrical performances by local troupes. Culinary offerings include traditional Syrian cuisine prepared by community cooperatives, with an emphasis on locally sourced ingredients. The event also features health awareness booths, environmental sustainability demonstrations, and a dedicated quiet area for families with special needs members.",
+    "category": "family",
+    "location": "Tishreen Park - Damascus",
+    "event_date": "2026-05-25",
+    "image": "https://picsum.photos/800/450?random=4"
+  },
+  {
+    "id": 5,
+    "title": "Technology and Innovation Conference",
+    "description": "The Technology and Innovation Conference is a high-level academic and industry gathering convened at the Conference Hall of the University of Damascus, focusing on emergent technologies and their applied implications for regional development. The conference programme features keynote addresses by distinguished scholars in artificial intelligence, invited talks on cybersecurity frameworks, and parallel sessions dedicated to software engineering methodologies, data science applications, and entrepreneurial ecosystems. Participants include faculty researchers, graduate students, industry practitioners, and policy-makers. A dedicated poster session allows early-career researchers to present empirical findings, while panel discussions interrogate the ethical dimensions of technological advancement in contexts of limited infrastructural resources. Proceedings are published in an indexed conference volume.",
+    "category": "culture",
+    "location": "Conference Hall - University of Damascus",
+    "event_date": "2026-06-05",
+    "image": "https://picsum.photos/800/450?random=5"
+  },
+  {
+    "id": 6,
+    "title": "Arabic Poetry Night",
+    "description": "The Arabic Poetry Night is a literary recital event convened at the Damascus Opera House, bringing together established and emerging poets from across the Arab world for an evening of verse, linguistic artistry, and cultural dialogue. The programme features both classical qasida forms and contemporary free-verse compositions, with readings delivered in Modern Standard Arabic and regional dialects. Each poet presents a curated selection of their work, followed by moderated discussions with literary critics and audience members. The event also includes a tribute segment honouring canonical figures in Arabic poetry, accompanied by traditional musical interludes. A published anthology of selected works is distributed to attendees, and an open-mic segment affords aspiring poets a platform for debut performances.",
+    "category": "culture",
+    "location": "Opera House - Damascus",
+    "event_date": "2026-05-18",
+    "image": "https://picsum.photos/800/450?random=6"
+  },
+  {
+    "id": 7,
+    "title": "Youth Basketball Tournament",
+    "description": "The Youth Basketball Tournament is a competitively structured athletic event targeting junior and youth divisions, organised by the Syrian Basketball Federation in collaboration with the Aleppo Sports Council. Held at the Sports Hall in Aleppo, the tournament adopts FIBA-endorsed regulations and features both 5-on-5 and 3-on-3 formats to accommodate varying levels of experience and physical development. Participating teams are grouped by age categories, with qualified squads advancing through a round-robin stage into single-elimination playoffs. Beyond competition, the event incorporates skills-development clinics conducted by certified coaches, lectures on sports nutrition and injury prevention, and a sportsmanship award programme. Scouts from regional academies attend to identify prospects for advanced training pathways.",
+    "category": "sports",
+    "location": "Sports Hall - Aleppo",
+    "event_date": "2026-07-01",
+    "image": "https://picsum.photos/800/450?random=7"
+  },
+  {
+    "id": 8,
+    "title": "Short Film Festival",
+    "description": "The Short Film Festival is an annual cinematic event held at Al-Kindi Cinema in Damascus, dedicated to showcasing short-form works produced by university students, independent filmmakers, and emerging directors from across the Arab region. The festival's competitive programme is organised into narrative fiction, documentary, animation, and experimental categories, with each submission evaluated by a jury comprising film academics, industry professionals, and festival programmers. Screenings are followed by Q-and-A sessions that facilitate discourse between creators and audiences. The festival also offers masterclasses on screenwriting, cinematography, and post-production techniques, as well as a pitching forum where selected participants present projects to potential producers and funding bodies. Awards are conferred for best film, best direction, and audience choice.",
+    "category": "culture",
+    "location": "Al-Kindi Cinema - Damascus",
+    "event_date": "2026-06-15",
+    "image": "https://picsum.photos/800/450?random=8"
+  },
+  {
+    "id": 9,
+    "title": "International Food Festival",
+    "description": "The International Food Festival is a gastronomic exposition held at the Exhibition Grounds in Damascus, presenting a comprehensive survey of global culinary traditions alongside an emphasis on Syrian and Levantine heritage cuisine. The festival is organised into pavilions representing distinct geographical regions, each featuring live cooking demonstrations by professional chefs, tasting stations, and educational displays on ingredient sourcing and preparation methods. Competitive elements include a cook-off challenge among local restaurants and a home-cook competition judged by a panel of food critics and culinary academics. Concurrent programming addresses topics in food security, sustainable agriculture, and the cultural anthropology of dining practices. The festival also hosts a marketplace for artisanal food products and kitchenware.",
+    "category": "family",
+    "location": "Exhibition Grounds - Damascus",
+    "event_date": "2026-08-10",
+    "image": "https://picsum.photos/800/450?random=9"
+  },
+  {
+    "id": 10,
+    "title": "Classical Music Concert",
+    "description": "The Classical Music Concert presents the National Symphony Orchestra in a programmatic performance of works drawn from the Western classical canon, featuring compositions by Ludwig van Beethoven, Wolfgang Amadeus Mozart, and Pyotr Ilyich Tchaikovsky. Held at the Damascus Opera House, the concert is conducted by a guest maestro of international standing and includes a solo performance by a distinguished virtuoso on the violin. The programme is structured across two acts with an intermission, incorporating a symphony, a concerto, and an overture selected for thematic coherence and technical brilliance. Pre-concert lectures offer historical and musicological context, and a post-concert reception allows attendees to engage with the performers. The event underscores the Opera House's commitment to high-calibre cultural programming.",
+    "category": "music",
+    "location": "Opera House - Damascus",
+    "event_date": "2026-05-30",
+    "image": "https://picsum.photos/800/450?random=10"
+  },
+  {
+    "id": 11,
+    "title": "Marathon for Health",
+    "description": "The Marathon for Health is a community-wide endurance event organised to promote physical fitness, preventive healthcare awareness, and charitable fundraising for medical infrastructure. Held at Umayyad Square in Damascus, the marathon offers multiple distance categories including a 5-kilometre fun run, a 10-kilometre competitive race, and a half-marathon route certified by the Syrian Athletics Federation. The course traverses historically significant landmarks and is supported by medical stations, hydration points, and volunteer marshals. Registration proceeds are allocated to the procurement of medical equipment for public hospitals. The event also features a health exposition with booths staffed by nutritionists, physiotherapists, and public health researchers, as well as children's activities and a ceremonial awards ceremony for category winners.",
+    "category": "sports",
+    "location": "Umayyad Square - Damascus",
+    "event_date": "2026-09-05",
+    "image": "https://picsum.photos/800/450?random=11"
+  },
+  {
+    "id": 12,
+    "title": "Children's Theater Festival",
+    "description": "The Children's Theater Festival is an educational and cultural event held at the Children's Culture Center in Damascus, presenting a week-long programme of theatrical performances specifically devised for young audiences. The programme includes puppet shows, interactive drama workshops, clown performances, and narrative theatre pieces adapted from classical and contemporary children's literature. Each production is selected for its pedagogical value, aesthetic merit, and age-appropriate content. The festival also incorporates participatory workshops in which children engage in mask-making, basic stagecraft, and improvisational exercises under the guidance of trained drama educators. A parallel professional development track offers seminars for teachers and youth workers on the integration of theatre into educational curricula. Performances are scheduled in both morning and afternoon sessions.",
+    "category": "family",
+    "location": "Children's Culture Center - Damascus",
+    "event_date": "2026-07-20",
+    "image": "https://picsum.photos/800/450?random=12"
+  },
+  {
+    "id": 13,
+    "title": "Digital Art Workshop",
+    "description": "The Digital Art Workshop is an intensive, practice-based educational programme conducted at the Art Hub in Damascus, offering participants systematic instruction in digital illustration, graphic design, and interactive media production. The curriculum is structured across multiple skill levels, accommodating beginners through to advanced practitioners, and employs industry-standard software including Adobe Photoshop, Illustrator, and Procreate. Instructional modules cover colour theory, typography, vector graphics, raster-based illustration, and user interface design. Each session combines lecture-based instruction with supervised studio work, and participants complete a portfolio project by the programme's conclusion. The workshop also features guest lectures by professional digital artists and a culminating exhibition of participant work. Certificates of completion are awarded to all participants who satisfy attendance and project submission requirements.",
+    "category": "culture",
+    "location": "Art Hub - Damascus",
+    "event_date": "2026-06-25",
+    "image": "https://picsum.photos/800/450?random=13"
+  },
+  {
+    "id": 14,
+    "title": "Jazz Night",
+    "description": "Jazz Night is an evening-length musical performance event hosted at the Cultural Center in Aleppo, featuring an ensemble of local jazz musicians alongside invited guest performers from the regional jazz circuit. The programme presents a curated setlist spanning traditional jazz standards, bebop compositions, modal jazz works, and original arrangements that incorporate Arabic maqam influences. The performance is structured in two sets with an intermission, allowing for both ensemble pieces and solo features. An open-mic segment in the latter portion of the evening invites emerging musicians to perform alongside the house band. The event also includes a brief lecture-demonstration on the history of jazz and its cross-cultural adaptations, contextualising the music within broader global and local artistic movements. Refreshments are available throughout.",
+    "category": "music",
+    "location": "Cultural Center - Aleppo",
+    "event_date": "2026-07-08",
+    "image": "https://picsum.photos/800/450?random=14"
+  },
+  {
+    "id": 15,
+    "title": "Environmental Awareness Symposium",
+    "description": "The Environmental Awareness Symposium is an interdisciplinary academic conference convened to address pressing ecological challenges facing the Levantine region, with particular emphasis on water scarcity, desertification, and urban sustainability. Held at the Faculty of Sciences at the University of Damascus, the symposium features invited keynote lectures by environmental scientists, parallel paper sessions presenting peer-reviewed research, and roundtable discussions involving government agencies and non-governmental organisations. Themes include renewable energy adoption, waste management strategies, biodiversity conservation, and environmental policy frameworks. Graduate researchers are invited to submit abstracts for poster presentations, with selected works published in the symposium proceedings. Field visits to local conservation sites and wastewater treatment facilities are organised for registered participants on the concluding day.",
+    "category": "culture",
+    "location": "Faculty of Sciences - University of Damascus",
+    "event_date": "2026-08-22",
+    "image": "https://picsum.photos/800/450?random=15"
+  },
+  {
+    "id": 16,
+    "title": "Women in Sports Conference",
+    "description": "The Women in Sports Conference is a dedicated forum addressing the participation, representation, and advancement of women and girls in athletic disciplines across Syria. Organised at the Olympic Committee Headquarters in Damascus, the conference assembles athletes, coaches, sports administrators, academics, and policy advocates for a programme comprising keynote addresses, panel discussions, and skills-development workshops. Topics include gender equity in sports funding, media representation of female athletes, physiological considerations in women's training, and leadership pathways within sports governance. The conference also features a networking luncheon and an awards ceremony honouring outstanding contributions to women's sports. Research papers on gender and sport are presented in a concurrent academic track, with selected submissions considered for publication.",
+    "category": "sports",
+    "location": "Olympic Committee Headquarters - Damascus",
+    "event_date": "2026-09-12",
+    "image": "https://picsum.photos/800/450?random=16"
+  },
+  {
+    "id": 17,
+    "title": "Calligraphy and Manuscript Exhibition",
+    "description": "The Calligraphy and Manuscript Exhibition presents a curated selection of historical and contemporary works in Arabic calligraphy housed at the National Library of Damascus, in collaboration with the Institute of Traditional Arts. The exhibition traces the evolution of Arabic script from early Kufic inscriptions through classical naskh, thuluth, diwani, and modern abstract calligraphic forms. Displayed items include illuminated manuscripts, architectural transcriptions, ceremonial documents, and works on paper by master calligraphers. Each piece is accompanied by interpretive panels providing historical context, technical analysis, and biographical information on the scribe or artist. The exhibition also features live calligraphy demonstrations and a workshop series in which participants receive introductory instruction in pen preparation, ink mixing, and fundamental stroke techniques under the supervision of certified calligraphers.",
+    "category": "culture",
+    "location": "National Library - Damascus",
+    "event_date": "2026-10-05",
+    "image": "https://picsum.photos/800/450?random=17"
+  },
+  {
+    "id": 18,
+    "title": "Rock Climbing Competition",
+    "description": "The Rock Climbing Competition is a vertically oriented sporting event organised at the Damascus Climbing Centre, featuring competitive disciplines including lead climbing, bouldering, and speed climbing across multiple difficulty grades. The event is sanctioned by the Syrian Climbing and Mountaineering Federation and adheres to international safety and judging protocols. Participants are categorised by age group and experience level, with separate divisions for amateur and elite competitors. Climbing routes are set by professional route-setters and are kept secret until the day of competition to ensure parity. The event also includes beginner-friendly introductory sessions supervised by certified instructors, equipment exhibitions by sporting goods manufacturers, and a talk on outdoor ethics and environmental stewardship in climbing contexts. Medals and gear prizes are awarded to category winners.",
+    "category": "sports",
+    "location": "Damascus Climbing Centre - Damascus",
+    "event_date": "2026-08-30",
+    "image": "https://picsum.photos/800/450?random=18"
+  },
+  {
+    "id": 19,
+    "title": "Indie Music Showcase",
+    "description": "The Indie Music Showcase is a live music event highlighting independent and underground musical acts from Syria and the broader Levantine region, held at the Cultural Centre in Damascus. The showcase features a multi-artist lineup spanning genres including alternative rock, electronic, folk-infused indie, and experimental soundscapes. Each act performs a 30-minute set, with transitions managed by a resident DJ. The event serves as a networking platform for independent musicians, producers, and venue bookers, fostering an ecosystem for non-mainstream musical expression. A listening station area allows attendees to discover recorded works by participating and affiliated artists. The showcase also includes a panel discussion on the economics of independent music production, distribution challenges, and the role of digital platforms in reaching audiences beyond traditional media channels.",
+    "category": "music",
+    "location": "Cultural Centre - Damascus",
+    "event_date": "2026-09-20",
+    "image": "https://picsum.photos/800/450?random=19"
+  },
+  {
+    "id": 20,
+    "title": "Parent-Child Sports Day",
+    "description": "Parent-Child Sports Day is a community recreational event designed to facilitate quality family interaction through structured physical activities and cooperative games. Held at the Al-Fayhaa Sports Complex in Damascus, the event features a circuit of stations each hosting a different activity, including three-legged races, sack races, obstacle courses, parachute games, and relay events adapted for mixed-age participation. Activities are designed to emphasise teamwork, communication, and mutual encouragement rather than competitive outcomes. Each participating family receives a passport card that is stamped upon completion of each station, with fully stamped cards redeemable for a small prize. The event also includes a rest area with refreshments, a face-painting booth, and a information table providing resources on family health, paediatric nutrition, and community sports programmes for children.",
+    "category": "family",
+    "location": "Al-Fayhaa Sports Complex - Damascus",
+    "event_date": "2026-10-12",
+    "image": "https://picsum.photos/800/450?random=20"
+  },
+  {
+    "id": 21,
+    "title": "Archaeology and Heritage Lecture Series",
+    "description": "The Archaeology and Heritage Lecture Series is an academic programme organised by the Department of Archaeology at the University of Damascus, presenting weekly lectures by specialists in Near Eastern archaeology, heritage conservation, and museology. Conducted in the university's main lecture theatre, the series covers topics including the excavation history of Syrian tell sites, the preservation of Palmyrene artefacts, digital documentation methodologies for endangered heritage, and the legal frameworks governing antiquities trade. Each lecture is followed by a moderated question-and-answer session. Registered participants who attend at least seventy percent of the lectures receive a certificate of attendance. The series is open to currently enrolled students, faculty members, and members of the public with an demonstrated interest in archaeological heritage.",
+    "category": "culture",
+    "location": "University of Damascus - Main Campus",
+    "event_date": "2026-10-20",
+    "image": "https://picsum.photos/800/450?random=21"
+  },
+  {
+    "id": 22,
+    "title": "Charity Football Match",
+    "description": "The Charity Football Match is a fundraising sporting event organised to support humanitarian relief operations serving displaced populations within Syria. The match features a friendly contest between a team composed of former professional football players and a squad representing local media personalities, held at the Al-Muhafaza Stadium in Damascus. All proceeds from ticket sales, concessions, and ancillary fundraising activities are directed to accredited humanitarian organisations operating in the region. The event includes a pre-match entertainment programme featuring live music and youth football demonstrations, as well as a halftime raffle with prizes donated by local businesses. The match is officiated by licensed referees and follows standard football regulations. Spectators are encouraged to bring in-kind donations of clothing and non-perishable food items at designated collection points.",
+    "category": "sports",
+    "location": "Al-Muhafaza Stadium - Damascus",
+    "event_date": "2026-11-08",
+    "image": "https://picsum.photos/800/450?random=22"
+  },
+  {
+    "id": 23,
+    "title": "Photography Masterclass",
+    "description": "The Photography Masterclass is an advanced instructional workshop conducted by a internationally exhibited photographer at the Damascus Art Institute, offering participants an in-depth exploration of photographic technique, visual storytelling, and professional practice. The curriculum encompasses camera operation fundamentals, lighting methodologies, composition principles, post-production workflows in Adobe Lightroom and Photoshop, and portfolio development strategies. The masterclass is structured across two full-day sessions, combining indoor lectures with outdoor fieldwork at historically significant locations in Old Damascus. Each participant receives individual critique on a portfolio of work produced during the fieldwork component. The masterclass is limited to twenty participants to ensure personalised instruction. A certificate of completion and a printed anthology of participant work are provided at the conclusion of the programme.",
+    "category": "culture",
+    "location": "Damascus Art Institute - Damascus",
+    "event_date": "2026-09-28",
+    "image": "https://picsum.photos/800/450?random=23"
+  },
+  {
+    "id": 24,
+    "title": "Outdoor Cinema Night",
+    "description": "Outdoor Cinema Night is an open-air film screening event held in the courtyard of the Damascus Citadel, presenting a curated programme of classic and contemporary Arab cinema under the night sky. The screening features a digitally restored projection of a landmark film from the Syrian cinematic canon, preceded by a short documentary on the history of cinema in the region. Seating is provided in the form of cushions and low stools arranged on the courtyard floor, and wireless headphones are available for attendees who prefer an enhanced audio experience. The event includes a pre-screening lecture by a film scholar contextualising the featured work within its historical and aesthetic frameworks. Concessions offer traditional refreshments including tea, coffee, and pastries. In the event of inclement weather, the screening is moved to an indoor alternative venue.",
+    "category": "family",
+    "location": "Damascus Citadel - Damascus",
+    "event_date": "2026-08-15",
+    "image": "https://picsum.photos/800/450?random=24"
+  },
+  {
+    "id": 25,
+    "title": "Table Tennis Open Tournament",
+    "description": "The Table Tennis Open Tournament is a competitively structured event sanctioned by the Syrian Table Tennis Federation, held at the Al-Jalaa Sports Hall in Damascus. The tournament features singles and doubles categories across men's, women's, and junior divisions, with matches conducted in accordance with International Table Tennis Federation regulations. The competition format comprises an initial group stage followed by knockout rounds, with all matches played on regulation-size tables with approved equipment. Each match is officiated by certified umpires, and electronic scoring systems are employed throughout. The tournament also incorporates a coaching clinic conducted by national team coaches, focusing on serve variation, footwork drills, and match strategy. Trophies, medals, and cash prizes are awarded to finalists and champions in each division.",
+    "category": "sports",
+    "location": "Al-Jalaa Sports Hall - Damascus",
+    "event_date": "2026-11-15",
+    "image": "https://picsum.photos/800/450?random=25"
+  },
+  {
+    "id": 26,
+    "title": "Traditional Music Ensemble Performance",
+    "description": "The Traditional Music Ensemble Performance presents a concert of classical Arab music performed by the Damascus Traditional Ensemble, a chamber group specialising in the repertoire of the medieval and early modern Islamic world. Held at the Khan As'ad Pasha, a restored Ottoman caravanserai now used as a cultural venue, the performance features instruments including the oud, qanun, ney, violin, and riq, performing works from the waslah and muwashshah traditions. The programme is structured as a narrative journey through the musical heritage of Bilad al-Sham, with spoken introductions providing historical and musicological context for each piece. The acoustics of the stone-walled venue contribute to the intimate auditory experience. Traditional refreshments are served during the intermission, and attendees have the opportunity to examine the instruments up close and speak with the musicians following the performance.",
+    "category": "music",
+    "location": "Khan As'ad Pasha - Damascus",
+    "event_date": "2026-10-28",
+    "image": "https://picsum.photos/800/450?random=26"
+  },
+  {
+    "id": 27,
+    "title": "Community Garden Workshop",
+    "description": "The Community Garden Workshop is an applied educational programme focused on urban agriculture, sustainable horticulture, and community green space development, conducted at the Baramkeh Community Garden in Damascus. The workshop is designed for residents, students, and community organisers interested in establishing and maintaining shared garden spaces in urban environments. Topics covered include soil preparation and composting, seasonal planting calendars, irrigation-efficient techniques, pest management without chemical pesticides, and the organisational structures necessary for sustaining community-managed gardens. Each session combines classroom instruction with hands-on garden work, and participants collectively plant and tend a demonstration plot throughout the workshop duration. Guest speakers include agricultural extension officers and representatives from existing community garden initiatives. Participants receive a handbook and a starter seed packet upon completion.",
+    "category": "family",
+    "location": "Baramkeh Community Garden - Damascus",
+    "event_date": "2026-11-01",
+    "image": "https://picsum.photos/800/450?random=27"
+  },
+  {
+    "id": 28,
+    "title": "Chess Championship",
+    "description": "The Chess Championship is a rated tournament organised by the Syrian Chess Federation, held at the Damascus Chess Academy and open to players holding current federation memberships as well as unrated participants. The tournament employs the Swiss system format over seven rounds, with a time control of 90 minutes per player plus a 30-second increment per move from move one. Games are recorded and submitted for federation rating calculation. The playing hall is equipped with tournament-standard boards, pieces, and clocks, and is supervised by licensed arbiters. A separate junior section accommodates players under the age of sixteen. The championship includes a lecture and analysis session conducted by a FIDE Master on the final day, reviewing instructive positions from the tournament's games. Trophies, rating points, and qualification berths to the national championship are awarded to top finishers.",
+    "category": "culture",
+    "location": "Damascus Chess Academy - Damascus",
+    "event_date": "2026-12-05",
+    "image": "https://picsum.photos/800/450?random=28"
+  },
+  {
+    "id": 29,
+    "title": "New Year's Eve Gala Dinner",
+    "description": "The New Year's Eve Gala Dinner is a formal celebratory event held at the Dama Rose Hotel in Damascus, offering attendees an evening of fine dining, live entertainment, and commemorative festivities to mark the conclusion of the calendar year. The programme begins with a cocktail reception featuring sparkling beverages and hors d'oeuvres, followed by a multi-course seated dinner prepared by the hotel's executive chef, with menu options accommodating standard dietary requirements and preferences. Musical entertainment is provided by a live band performing a repertoire spanning jazz standards, Arabic classics, and contemporary favourites, with a dance floor available throughout the evening. As midnight approaches, a ceremonial countdown is accompanied by a sparkling toast and a fireworks display visible from the hotel's terrace. Formal attire is requested, and advance reservation is required.",
+    "category": "family",
+    "location": "Dama Rose Hotel - Damascus",
+    "event_date": "2026-12-31",
+    "image": "https://picsum.photos/800/450?random=29"
+  },
+  {
+    "id": 30,
+    "title": "Contemporary Dance Performance",
+    "description": "The Contemporary Dance Performance is a professionally staged production presented by the Damascus Contemporary Dance Company, held at the Al-Assad Cultural Centre in Damascus. The programme features three distinct choreographic works exploring themes of memory, displacement, and renewal, developed through a collaborative process involving the company's resident choreographers, composers, and lighting designers. Each piece integrates contemporary dance techniques with elements drawn from traditional Levantine movement vocabularies, accompanied by original musical scores performed live by a chamber ensemble. The performance runs approximately seventy minutes without intermission. A post-show dialogue session allows audience members to engage with the dancers and creative team regarding the conceptual and technical dimensions of the work. The production is supported by the Ministry of Culture and is part of the centre's annual performing arts series.",
+    "category": "culture",
+    "location": "Al-Assad Cultural Centre - Damascus",
+    "event_date": "2026-12-15",
+    "image": "https://picsum.photos/800/450?random=30"
+  }
+]

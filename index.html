@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | Events Guide</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <link rel="icon" type="image/svg+xml" href="./assets/images/logo.svg" />
+  </head>
+  <body>
+    <!-- ===== Navigation Bar ===== -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="./index.html">
+          <img
+            src="./assets/images/logo.svg"
+            alt="Events Guide"
+            class="brand-icon"
+          />
+          Events Guide
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-1">
+            <li class="nav-item">
+              <a class="nav-link active" href="./index.html"
+                ><i class="fas fa-home me-1"></i> Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./events.html"
+                ><i class="fas fa-calendar-alt me-1"></i> Events</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html"
+                ><i class="fas fa-info-circle me-1"></i> About</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html"
+                ><i class="fas fa-envelope me-1"></i> Contact</a
+              >
+            </li>
+          </ul>
+          <div class="d-flex align-items-center gap-2">
+            <button
+              id="darkModeBtn"
+              class="theme-toggle"
+              onclick="toggleDarkMode()"
+              title="Dark Mode"
+              aria-label="Toggle dark mode"
+            >
+              <div class="toggle-track">
+                <div class="toggle-bg toggle-bg-day"></div>
+                <div class="toggle-bg toggle-bg-night"></div>
+                <div class="toggle-clouds">
+                  <i class="fas fa-cloud"></i>
+                  <i class="fas fa-cloud"></i>
+                </div>
+                <div class="toggle-stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+              </div>
+              <div class="toggle-thumb">
+                <i class="fas fa-sun icon-sun"></i>
+                <i class="fas fa-moon icon-moon"></i>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="floating-shape"></div>
+      <div class="floating-shape"></div>
+      <div class="container">
+        <h1><i class="fas fa-calendar-star me-2"></i>Events Guide</h1>
+        <p>
+          Discover the best cultural, sports, music, and family events in one
+          place
+        </p>
+        <div class="btn-group btn-group-lg mt-2" role="group">
+          <a href="./events.html" class="btn btn-warning fw-bold px-4">
+            <i class="fas fa-search me-2"></i>Browse Events
+          </a>
+          <a href="./about.html" class="btn btn-light fw-bold px-4">
+            <i class="fas fa-info-circle me-2"></i>About Us
+          </a>
+        </div>
+        <!-- Quick Stats -->
+        <div class="row justify-content-center mt-4 g-3">
+          <div class="col-auto">
+            <div
+              class="px-4 py-2 rounded-pill"
+              style="background: rgba(255, 255, 255, 0.15)"
+            >
+              <i class="fas fa-calendar-check me-2"></i>
+              <strong id="totalEventsCount">0</strong> events available
+            </div>
+          </div>
+          <div class="col-auto">
+            <div
+              class="px-4 py-2 rounded-pill"
+              style="background: rgba(255, 255, 255, 0.15)"
+            >
+              <i class="fas fa-tags me-2"></i>4 Categories
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Events Carousel -->
+    <section class="carousel-section py-5">
+      <div class="container">
+        <div class="section-title">
+          <h2>
+            <i class="fas fa-star me-2 text-warning"></i>Featured Events This
+            Week
+          </h2>
+          <p>Don't miss what's happening around you</p>
+        </div>
+
+        <div
+          id="featuredCarousel"
+          class="carousel slide"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-indicators" id="carouselIndicators"></div>
+          <div class="carousel-inner" id="carouselInner"></div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#featuredCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#featuredCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Browse by Category -->
+    <section class="py-5" style="background: var(--bg-body)">
+      <div class="container">
+        <div class="section-title animate-in">
+          <h2>Browse by Category</h2>
+          <p>Choose what suits you and enjoy what you love</p>
+        </div>
+
+        <div class="row g-3 justify-content-center">
+          <div class="col-lg-3 col-md-6 col-6">
+            <a href="./events.html?cat=culture" class="category-box cat-box-1 animate-in stagger-1">
+              <i class="fas fa-theater-masks"></i>
+              <h5>Culture & Arts</h5>
+            </a>
+          </div>
+          <div class="col-lg-3 col-md-6 col-6">
+            <a href="./events.html?cat=sports" class="category-box cat-box-2 animate-in stagger-2">
+              <i class="fas fa-futbol"></i>
+              <h5>Sports</h5>
+            </a>
+          </div>
+          <div class="col-lg-3 col-md-6 col-6">
+            <a href="./events.html?cat=music" class="category-box cat-box-3 animate-in stagger-3">
+              <i class="fas fa-music"></i>
+              <h5>Music</h5>
+            </a>
+          </div>
+          <div class="col-lg-3 col-md-6 col-6">
+            <a href="./events.html?cat=family" class="category-box cat-box-4 animate-in stagger-4">
+              <i class="fas fa-users"></i>
+              <h5>Family & Entertainment</h5>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest Events -->
+    <section class="py-5" style="background: var(--bg-section)">
+      <div class="container">
+        <div class="section-title">
+          <h2>Latest Events</h2>
+          <p>Recently added events</p>
+        </div>
+
+        <div class="row g-4" id="latestEventsContainer"></div>
+
+        <div class="text-center mt-4">
+          <a href="./events.html" class="btn btn-outline-primary btn-lg px-5">
+            <i class="fas fa-calendar-alt me-2"></i>View All Events
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section animate-in">
+      <div class="container">
+        <div class="row text-center g-4">
+          <div class="col-md-3 col-6">
+            <div class="stat-item animate-in stagger-1">
+              <i class="fas fa-calendar-check" style="color: #f59e0b"></i>
+              <h3 id="statTotalEvents">0+</h3>
+              <p>Registered Events</p>
+            </div>
+          </div>
+          <div class="col-md-3 col-6">
+            <div class="stat-item animate-in stagger-2">
+              <i class="fas fa-tags" style="color: #6ee7b7"></i>
+              <h3 data-target="4">0+</h3>
+              <p>Categories</p>
+            </div>
+          </div>
+          <div class="col-md-3 col-6">
+            <div class="stat-item animate-in stagger-3">
+              <i class="fas fa-map-marker-alt" style="color: #fca5a5"></i>
+              <h3 data-target="10">0+</h3>
+              <p>Cities Covered</p>
+            </div>
+          </div>
+          <div class="col-md-3 col-6">
+            <div class="stat-item animate-in stagger-4">
+              <i class="fas fa-users" style="color: #c4b5fd"></i>
+              <h3 data-target="500">0+</h3>
+              <p>Monthly Visitors</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Members -->
+    <section class="team-section-bar">
+      <div class="container">
+        <div class="d-flex flex-wrap align-items-center justify-content-center gap-4">
+          <div class="team-member-badge">
+            <div class="team-member-avatar">
+              <i class="fas fa-user"></i>
+            </div>
+            <div class="team-member-info">
+              <span class="team-member-name">Hala Aldris</span>
+              <span class="team-member-id">Hala_272666</span>
+            </div>
+            <span class="team-member-role">Full Stack</span>
+          </div>
+          <div class="team-meta">
+            <span><i class="fas fa-graduation-cap"></i> BWP401</span>
+            <span><i class="fas fa-university"></i> Syrian Virtual University</span>
+            <span><i class="fas fa-calendar"></i> 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-inner animate-in">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-7">
+              <h3 class="cta-title">Never Miss an Event Again</h3>
+              <p class="cta-text">Join thousands of attendees who discover their next experience through Events Guide. Subscribe to stay updated on the latest events across Syria.</p>
+            </div>
+            <div class="col-lg-5">
+              <form class="cta-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+                <div class="cta-input-group">
+                  <input type="email" class="cta-input" placeholder="Enter your email" required>
+                  <button type="submit" class="cta-btn">Subscribe</button>
+                </div>
+                <p class="cta-note">No spam. Unsubscribe anytime.</p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="footer-brand">
+              <img src="./assets/images/logo.svg" alt="Events Guide" />
+              Events Guide
+            </div>
+            <p class="footer-desc">
+              Your comprehensive platform for discovering cultural, sports,
+              music, and family events in Syria. Find your next experience.
+            </p>
+          </div>
+          <div class="col-lg-2 col-md-6 col-6">
+            <h5>Quick Links</h5>
+            <ul class="footer-links">
+              <li><a href="./index.html">Home</a></li>
+              <li><a href="./events.html">Events</a></li>
+              <li><a href="./about.html">About Us</a></li>
+              <li><a href="./contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6 col-6">
+            <h5>Contact</h5>
+            <div class="footer-contact-item">
+              <i class="fas fa-envelope"></i>
+              <span>info@events-guide.com</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fas fa-phone"></i>
+              <span>+963 11 234 5678</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Damascus, Syria</span>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h5>Follow Us</h5>
+            <div class="footer-social">
+              <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+              <a href="#" title="Telegram"><i class="fab fa-telegram"></i></a>
+            </div>
+          </div>
+        </div>
+        <hr />
+        <div class="footer-bottom">
+          &copy; <span id="footerYear"></span> Events Guide &mdash; BWP401
+          &mdash; Syrian Virtual University
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll Up / Down Button -->
+    <button id="scrollBtn" onclick="scrollBtnClick()" title="Scroll to Bottom">
+      <i class="fas fa-chevron-down"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="./assets/js/main.js"></script>
+    <!-- Page-specific logic -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        loadEvents(function () {
+          // Sort by id descending (latest first)
+          var sorted = allEvents.slice().sort(function (a, b) {
+            return b.id - a.id;
+          });
+
+          // ===== Featured: first 3 =====
+          var featured = sorted.slice(0, 3);
+          var indicatorsHtml = "";
+          var innerHtml = "";
+
+          featured.forEach(function (ev, i) {
+            indicatorsHtml +=
+              '<button type="button" data-bs-target="#featuredCarousel" data-bs-slide-to="' +
+              i +
+              '"' +
+              (i === 0 ? ' class="active"' : "") +
+              "></button>";
+
+            innerHtml +=
+              '<div class="carousel-item' +
+              (i === 0 ? " active" : "") +
+              '">' +
+              '<img src="' +
+              imgSrc(ev.image) +
+              '" class="d-block w-100" alt="' +
+              ev.title +
+              '">' +
+              '<div class="carousel-caption">' +
+              '<span class="badge ' +
+              catClass(ev.category) +
+              ' mb-2">' +
+              ev.category +
+              "</span>" +
+              "<h5>" +
+              ev.title +
+              "</h5>" +
+              '<p class="d-none d-md-block"><i class="fas fa-calendar-alt me-1"></i> ' +
+              formatDate(ev.event_date) +
+              ' &nbsp;&nbsp; <i class="fas fa-map-marker-alt me-1"></i> ' +
+              ev.location +
+              "</p>" +
+              '<a href="./event.html?id=' +
+              ev.id +
+              '" class="btn btn-warning btn-sm fw-bold">View Details</a>' +
+              "</div></div>";
+          });
+
+          document.getElementById("carouselIndicators").innerHTML =
+            indicatorsHtml;
+          document.getElementById("carouselInner").innerHTML = innerHtml;
+
+          // ===== Latest Events: first 6 =====
+          var latest = sorted.slice(0, 6);
+          var container = document.getElementById("latestEventsContainer");
+          container.innerHTML = "";
+          latest.forEach(function (ev) {
+            container.innerHTML += renderEventCard(ev);
+          });
+          observeAnimatableElements();
+
+          // ===== Stats =====
+          var total = allEvents.length;
+          document.getElementById("totalEventsCount").textContent = total;
+          document.getElementById("statTotalEvents").setAttribute("data-target", total);
+          initCounters();
+
+          // Reinitialize carousel
+          var carouselEl = document.getElementById("featuredCarousel");
+          if (carouselEl) {
+            new bootstrap.Carousel(carouselEl, { ride: "carousel" });
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
